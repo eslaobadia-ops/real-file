@@ -1,0 +1,5 @@
+Flask==3.0.3
+Flask-Cors==3.0.10
+pyjwt==2.8.0
+Werkzeug==3.0.0
+python-dotenv
